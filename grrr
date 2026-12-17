@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/holder333222/blisster/refs/heads/main/source_m.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/holder333222/blisster/refs/heads/main/source_k.lua"))()
