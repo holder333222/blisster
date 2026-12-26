@@ -1,0 +1,6 @@
+local games = {
+	{ Name = "Murder Mystery 2", Url = "https://api.polsec.net/loader/66559f69199b6b8f/c6455dd96f1c3ad1" },
+	{ Name = "Blox Fruits", Url = "https://api.polsec.net/loader/66559f69199b6b8f/acd0161469aead05" },
+	{ Name = "Phantom Forces", Url = "https://api.polsec.net/loader/66559f69199b6b8f/dfdfa6ab18ce6b4e" },
+	{ Name = "Adopt Me", Url = "https://api.polsec.net/loader/66559f69199b6b8f/0bdc317656796e2a" },
+}
